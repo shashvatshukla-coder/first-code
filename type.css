@@ -1,0 +1,16 @@
+ #box{
+    background-color: blue;
+    color: white;
+
+ }
+ .heading{
+    color:brown
+ }
+ button{
+    color: green;
+    background-color: black;
+ }
+ h1{
+    text-align: center;
+    text-decoration: underline;
+ }

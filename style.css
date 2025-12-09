@@ -1,0 +1,20 @@
+ *{
+   color:pink;
+ }
+ h1{
+    color:rgb(18, 169, 35);
+
+ }
+ h2{
+   color:calc();
+ }
+ h3{
+   color:purple;
+ }
+ button{
+   color:red;
+   background-color:aqua;
+ }
+ body{
+   background-color: aquamarine;
+ }
